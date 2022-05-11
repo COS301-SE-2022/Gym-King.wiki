@@ -12,6 +12,8 @@ LinkedIn Profile:
 
 ## Jade Peche
 I am studying BSc Information and Knowledge Systems with software development as my elective group. I enjoy working on user interfaces and my goal is to one day start working in software, app or web development as a frontend developer and designer. I am very disciplined and organised and love learning new programming languages and exploring new technologies. It takes me a bit longer to grasp back-end concepts, but I work very hard to understand them. I am excited to work on this project and learn more about the software development industry. <br>
+Github Profile: https://github.com/jademichellepeche <br>
+LinkedIn Profile: https://www.linkedin.com/in/jade-peche/
 
 ## Ryan Broemer
 I am Ryan Broemer, currently studying at the University of Pretoria. I am studying BSc Information and Knowledge Systems. I have a huge interest in anything related to data science as that is where I would like to find myself one day. I am good with learning new languages and really enjoy data management. I also like database related problems. Sometimes I run into thought issues. I cannot make certain next step decisions myself. Usually wait for my next task or job from our group leader. I believe I can put the knowledge I have learned to the test by hopefully working with you and my team to create an amazing product. <br>
