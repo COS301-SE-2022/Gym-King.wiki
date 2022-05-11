@@ -1,6 +1,8 @@
 ## Robyn Hancock
 I am currently studying BSc Information and Knowledge Systems at the University of Pretoria. I was drawn to the field of Information Technology because of how dynamic it is. Whilst there have been times where I felt a little lost when learning new programming languages and concepts, I love a good challenge and learning more about something I enjoy. 
-I believe that the University of Pretoria gives its students a wonderful opportunity to be able to have a small taste of the industry before we dive in headfirst once we graduate, and I look forward to hopefully working with you and your company on this exciting project.
+I believe that the University of Pretoria gives its students a wonderful opportunity to be able to have a small taste of the industry before we dive in headfirst once we graduate, and I look forward to hopefully working with you and your company on this exciting project. <br>
+Github Profile: https://github.com/RobynHancock <br>
+LinkedIn Profile: https://www.linkedin.com/in/robyn-c-hancock/ 
 
 
 ## Dylan Whiteford
