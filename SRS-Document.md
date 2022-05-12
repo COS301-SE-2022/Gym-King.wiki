@@ -15,3 +15,4 @@ Using open source technology, with a dash of Augmented Reality (AR), Gym King pl
 # Quality Requirements
 # Trace-ability Matrix
 # Link to Document
+[Gym King - Codebusters - Demo 1.pdf](https://github.com/COS301-SE-2022/Gym-King/files/8682399/Gym.King.-.Codebusters.-.Demo.1.pdf)
