@@ -13,6 +13,7 @@ Gym King is a collaborative project between the University of Pretoria's COS 301
 
 # University of Pretoria Mentor
 * David Walker
+* Mathilda Bresler
 
 # Developers - CodeBusters
 * Robyn Hancock
