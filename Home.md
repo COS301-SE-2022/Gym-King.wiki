@@ -23,3 +23,4 @@ Gym King is a collaborative project between the University of Pretoria's COS 301
 * Dylan Whiteford
 
 # Project Board
+[Project Board](https://github.com/COS301-SE-2022/Gym-King/projects/1)
