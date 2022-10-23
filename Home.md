@@ -21,3 +21,5 @@ Gym King is a collaborative project between the University of Pretoria's COS 301
 * Thivessh Jhugroo
 * Ryan Broemer
 * Dylan Whiteford
+
+# Project Board
