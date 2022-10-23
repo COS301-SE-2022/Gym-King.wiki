@@ -1,3 +1,8 @@
+<div align="center"> 
+
+![GYM_KING_free-file_5](https://user-images.githubusercontent.com/92938217/195381250-76466f42-204a-4704-a6f2-5e186014d7ac.png) 
+
+</div>
 # Project Description
 Gym King is an application designed to give gym goers an extra motivatinal boost. Gym King will allow gym users to improve their workout and earn badges for doing so. The application achieves this using a combination of Artifical Intelligence, Augmented Reality and Open Source Technologies.
 
